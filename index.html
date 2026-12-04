@@ -52,7 +52,7 @@ redirect_from:
     {% assign primero = site.productos | where: "categoria", c.slug | sort: "orden" | first %}
     {% assign foto = nil %}
     {% if primero.imagen %}
-    {% assign ruta = '/assets/img/' | append: primero.imagen %}
+    {% assign ruta = primero.imagen | split: '/' | last | prepend: '/assets/img/' %}
     {% assign foto = site.static_files | where: "path", ruta | first %}
     {% endif %}
     <a class="tarjeta" href="{{ '/productos/' | relative_url }}#{{ c.slug }}">
