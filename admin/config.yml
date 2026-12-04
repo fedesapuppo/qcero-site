@@ -2,9 +2,8 @@ backend:
   name: github
   repo: fedesapuppo/qcero-site
   branch: main
-locale: es
 media_folder: assets/img
-public_folder: ""
+public_folder: /assets/img
 collections:
   - name: datos
     label: Colores y obras
