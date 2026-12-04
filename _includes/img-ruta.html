@@ -1,0 +1,2 @@
+{%- assign nombre = include.src | split: '/' | last -%}
+{{- '/assets/img/' | append: include.carpeta | append: nombre | relative_url -}}
