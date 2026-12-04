@@ -20,9 +20,11 @@ layout: default
       <h1>{{ page.title }}</h1>
       {% if page.resumen %}<p class="bajada">{{ page.resumen }}</p>{% endif %}
       {% if page.aviso %}<p class="prod-aviso">{{ page.aviso }}</p>{% endif %}
-      {% if page.como_funciona %}
+      {% assign como = page.como_funciona %}
+      {% if page.resumen and como %}{% assign inicio = como | slice: 0, page.resumen.size %}{% if inicio == page.resumen %}{% assign como = como | remove_first: page.resumen | strip %}{% endif %}{% endif %}
+      {% if como and como != "" %}
       <h2>Cómo funciona</h2>
-      <p>{{ page.como_funciona }}</p>
+      <p>{{ como }}</p>
       {% endif %}
       {% if page.para_que %}
       <h2>Para qué se usa</h2>
@@ -31,7 +33,7 @@ layout: default
       {% if page.croquis %}
       <h2>Croquis</h2>
       {% capture alt_croquis %}Croquis técnico de {{ page.title | downcase }}{% endcapture %}
-      <figure class="prod-croquis">{% include img.html src=page.croquis alt=alt_croquis sizes="(min-width: 900px) 40vw, 100vw" %}</figure>
+      <figure class="prod-croquis">{% include img.html src=page.croquis alt=alt_croquis ancho=1200 alto=1000 sizes="(min-width: 900px) 40vw, 100vw" %}</figure>
       {% endif %}
       {% if page.medida_maxima %}
       <h2>Medida máxima</h2>
