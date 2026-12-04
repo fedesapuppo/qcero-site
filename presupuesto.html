@@ -12,23 +12,31 @@ resumen: Completá lo que sepas. Con estos datos te cotizamos más rápido y con
     <legend>Tus datos</legend>
     <div class="form-campo">
       <label for="f-nombre">Nombre y apellido <span class="form-marca">(obligatorio)</span></label>
-      <input id="f-nombre" name="nombre" type="text" required autocomplete="name" autocapitalize="words">
+      <input id="f-nombre" name="Nombre" type="text" required autocomplete="name" autocapitalize="words">
     </div>
     <div class="form-campo">
       <label for="f-celular">Celular <span class="form-marca">(obligatorio)</span></label>
-      <input id="f-celular" name="celular" type="tel" required autocomplete="tel" inputmode="tel">
+      <input id="f-celular" name="Celular" type="tel" required autocomplete="tel" inputmode="tel">
     </div>
     <div class="form-campo">
       <label for="f-zona">Zona de instalación <span class="form-marca">(obligatorio)</span></label>
-      <input id="f-zona" name="zona" type="text" required autocomplete="address-level2" placeholder="Por ejemplo, Alta Gracia">
+      <input id="f-zona" name="Zona" type="text" required autocomplete="address-level2" placeholder="Por ejemplo, Alta Gracia">
     </div>
   </fieldset>
 
   <fieldset>
     <legend>Tus aberturas</legend>
+    <fieldset class="form-grupo">
+      <legend>Obra nueva o renovación <span class="form-marca">(opcional)</span></legend>
+      <p class="opciones">
+        <label class="check"><input type="radio" name="Tipo de obra" value="Obra nueva"> Obra nueva</label>
+        <label class="check"><input type="radio" name="Tipo de obra" value="Renovación"> Renovación</label>
+      </p>
+    </fieldset>
+
     <div class="form-campo">
       <label for="f-producto">Producto <span class="form-marca">(opcional)</span></label>
-      <input id="f-producto" name="producto" type="text" list="lista-productos" autocomplete="off">
+      <input id="f-producto" name="Producto" type="text" list="lista-productos" autocomplete="off">
       <datalist id="lista-productos">{% assign ps = site.productos | sort: "title" %}{% for p in ps %}<option value="{{ p.title }}">{% endfor %}</datalist>
     </div>
 
@@ -36,50 +44,42 @@ resumen: Completá lo que sepas. Con estos datos te cotizamos más rápido y con
       <legend>Color de las aberturas</legend>
       <ul class="form-colores">
         {% for c in site.data.colores %}
-        <li><label class="form-color"><input type="radio" name="color" value="{{ c.nombre }}">{% include img.html src=c.imagen alt="" fondo=c.tono chico=480 sizes="(min-width: 600px) 120px, 33vw" %}<span>{{ c.nombre }}</span></label></li>
+        <li><label class="form-color"><input type="radio" name="Color" value="{{ c.nombre }}">{% include img.html src=c.imagen alt="" fondo=c.tono chico=480 sizes="(min-width: 600px) 120px, 33vw" %}<span>{{ c.nombre }}</span></label></li>
         {% endfor %}
       </ul>
       <div class="form-campo">
         <label for="f-otro-color">Otro color o consultar</label>
-        <input id="f-otro-color" name="otro_color" type="text" autocomplete="off">
+        <input id="f-otro-color" name="Otro color" type="text" autocomplete="off">
       </div>
     </fieldset>
 
     <fieldset class="form-grupo">
       <legend>Mosquiteros</legend>
       <p class="opciones">
-        <label class="check"><input type="radio" name="mosquiteros" value="Sí"> Sí</label>
-        <label class="check"><input type="radio" name="mosquiteros" value="No"> No</label>
+        <label class="check"><input type="radio" name="Mosquiteros" value="Sí"> Sí</label>
+        <label class="check"><input type="radio" name="Mosquiteros" value="No"> No</label>
       </p>
     </fieldset>
 
     <fieldset class="form-grupo">
       <legend>Tipo de vidrio</legend>
       <p class="opciones form-columna">
-        <label class="check"><input type="radio" name="vidrio" value="DVH estándar"> DVH estándar</label>
-        <label class="check"><input type="radio" name="vidrio" value="DVH con Low-E"> DVH con Low-E</label>
-        <label class="check"><input type="radio" name="vidrio" value="DVH laminado de seguridad"> DVH laminado de seguridad</label>
-        <label class="check"><input type="radio" name="vidrio" value="No sé, necesito asesoramiento"> No sé, necesito asesoramiento</label>
+        <label class="check"><input type="radio" name="Vidrio" value="DVH estándar"> DVH estándar</label>
+        <label class="check"><input type="radio" name="Vidrio" value="DVH con Low-E"> DVH con Low-E</label>
+        <label class="check"><input type="radio" name="Vidrio" value="DVH laminado de seguridad"> DVH laminado de seguridad</label>
+        <label class="check"><input type="radio" name="Vidrio" value="No sé, necesito asesoramiento"> No sé, necesito asesoramiento</label>
       </p>
     </fieldset>
 
     <div class="form-campo">
       <label for="f-planilla">Planilla de aberturas</label>
-      <p class="nota form-ayuda" id="f-planilla-ayuda">Es la lista de las ventanas y puertas de tu obra, con sus medidas. Puede ser un PDF, una foto o una planilla de cálculo.</p>
-      <input id="f-planilla" name="planilla" type="file" accept=".pdf,image/*,.xls,.xlsx,.ods,.csv" aria-describedby="f-planilla-ayuda">
+      <p class="nota form-ayuda" id="f-planilla-ayuda">Es la lista de las ventanas y puertas de tu obra, con sus medidas. Puede ser un PDF, una foto o una planilla de cálculo, de hasta 10 MB.</p>
+      <input id="f-planilla" name="Planilla" type="file" accept=".pdf,image/*,.xls,.xlsx,.ods,.csv" aria-describedby="f-planilla-ayuda">
     </div>
-
-    <fieldset class="form-grupo">
-      <legend>Obra nueva o renovación <span class="form-marca">(opcional)</span></legend>
-      <p class="opciones">
-        <label class="check"><input type="radio" name="tipo_de_obra" value="Obra nueva"> Obra nueva</label>
-        <label class="check"><input type="radio" name="tipo_de_obra" value="Renovación"> Renovación</label>
-      </p>
-    </fieldset>
 
     <div class="form-campo">
       <label for="f-comentarios">Comentarios <span class="form-marca">(opcional)</span></label>
-      <textarea id="f-comentarios" name="comentarios" rows="5"></textarea>
+      <textarea id="f-comentarios" name="Comentarios" rows="5"></textarea>
     </div>
   </fieldset>
 
