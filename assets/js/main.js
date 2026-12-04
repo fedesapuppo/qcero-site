@@ -34,16 +34,48 @@
 
   var parametros = new URLSearchParams(location.search);
   var producto = parametros.get("producto");
-  var campo = document.querySelector('.formulario [name="producto"]');
+  var campo = document.querySelector('.formulario [name="Producto"]');
   if (producto && campo) campo.value = producto;
 
   var color = parametros.get("color");
   if (color) {
     var buscado = color.trim().toLowerCase();
-    var radios = document.querySelectorAll('.formulario input[type="radio"][name="color"]');
+    var radios = document.querySelectorAll('.formulario input[type="radio"][name="Color"]');
     var elegido = Array.prototype.find.call(radios, function (r) { return r.value.toLowerCase() === buscado; });
-    var otro = document.querySelector('.formulario [name="otro_color"]');
+    var otro = document.querySelector('.formulario [name="Otro color"]');
     if (elegido) elegido.checked = true;
     else if (otro) otro.value = color;
   }
+
+  var presupuesto = document.querySelector(".form-presupuesto");
+  if (presupuesto) {
+    var vacio = function (c) {
+      if (c.type === "file") return c.files.length === 0;
+      if (c.type === "radio") return !presupuesto.querySelector('[name="' + c.name + '"]:checked');
+      return c.value.trim() === "";
+    };
+
+    presupuesto.addEventListener("submit", function () {
+      var asunto = presupuesto.querySelector('[name="_subject"]');
+      var nombre = presupuesto.querySelector('[name="Nombre"]').value.trim();
+      var zona = presupuesto.querySelector('[name="Zona"]').value.trim();
+      if (asunto) asunto.value = "Pedido de presupuesto: " + nombre + ", " + zona;
+
+      var apagados = [];
+      Array.prototype.forEach.call(presupuesto.elements, function (c) {
+        if (!c.name || c.name.charAt(0) === "_" || c.disabled || !vacio(c)) return;
+        c.disabled = true;
+        apagados.push(c);
+      });
+
+      setTimeout(function () {
+        apagados.forEach(function (c) { c.disabled = false; });
+      }, 0);
+    });
+
+    window.addEventListener("pageshow", function () {
+      Array.prototype.forEach.call(presupuesto.elements, function (c) { c.disabled = false; });
+    });
+  }
 })();
+
