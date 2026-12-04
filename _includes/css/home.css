@@ -24,7 +24,8 @@
 .home-promedio-cifra { font-family: var(--titulos); font-weight: 800; font-size: 2.6rem; line-height: 1; color: var(--negro); }
 .home-estrellas { --valor: 100%; display: inline-block; margin: 0; font-size: 1.3rem; line-height: 1; letter-spacing: 2px; background: linear-gradient(90deg, #f5a623 var(--valor), #d6d1ca var(--valor)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .home-estrellas::before { content: "★★★★★"; }
-.home-resenas-lista { list-style: none; padding: 0 16px 12px 0; margin: 0 -16px 16px 0; display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+.home-resenas-lista { list-style: none; padding: 0 16px 12px 0; margin: 0 -16px 16px 0; display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.home-resenas-lista::-webkit-scrollbar { display: none; }
 .home-resenas-lista li { flex: 0 0 85%; scroll-snap-align: start; }
 .home-resenas-lista figure { margin: 0; height: 100%; padding: 20px; background: var(--suave); border-radius: var(--radio); display: flex; flex-direction: column; gap: 12px; }
 .home-resenas-lista blockquote { margin: 0; font-family: var(--texto); font-size: 1rem; line-height: 1.6; color: var(--tinta); flex: 1; }
@@ -41,10 +42,10 @@
 .obras-grilla img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: opacity .15s; }
 .obras-grilla a:hover img { opacity: .85; }
 
-.cont-grilla { display: grid; gap: 40px; }
+.cont-grilla { display: grid; gap: 40px; margin-top: 32px; }
 .cont-grilla > * { min-width: 0; }
 @media (min-width: 900px) { .cont-grilla { grid-template-columns: 1fr 1.3fr; align-items: start; } }
-.cont-datos h2 { font-size: 1.6rem; margin-top: 32px; }
+.cont-datos h2 { font-size: 1.6rem; margin-top: 40px; }
 .cont-datos h2:first-child { margin-top: 0; }
 .cont-datos p { margin: 0 0 8px; }
 .cont-datos .botones { margin: 0 0 16px; }

@@ -8,7 +8,7 @@ redirect_from:
   - /publicidad-lateral/
 ---
 <section class="hero home-hero">
-  {% include img.html src=page.imagen alt="Living con grandes aberturas de PVC Qcero" loading="eager" sizes="100vw" class="hero-fondo" %}
+  {% include img.html src=page.imagen alt="Living con grandes aberturas de PVC Qcero" loading="eager" prioridad=true sizes="100vw" class="hero-fondo" %}
   <div class="contenedor hero-texto home-hero-texto">
     <h1>Confort y precisión en cada proyecto.</h1>
     <p class="bajada">Aberturas de PVC pensadas para disfrutar.</p>
@@ -56,7 +56,7 @@ redirect_from:
     {% assign foto = site.static_files | where: "path", ruta | first %}
     {% endif %}
     <a class="tarjeta" href="{{ '/productos/' | relative_url }}#{{ c.slug }}">
-      {% if foto %}{% include img.html src=primero.imagen alt="" sizes="(min-width: 900px) 33vw, (min-width: 600px) 50vw, 100vw" %}{% endif %}
+      {% if foto %}{% include img.html src=primero.imagen alt="" loading="eager" sizes="(min-width: 900px) 33vw, (min-width: 600px) 50vw, 100vw" %}{% endif %}
       <span class="tarjeta-texto"><strong>{{ c.nombre }}</strong><span>{{ c.texto }}</span></span>
     </a>
     {% endfor %}
@@ -94,7 +94,7 @@ redirect_from:
       <span class="home-estrellas" style="--valor: {{ r.promedio | divided_by: 5.0 | times: 100 }}%" aria-hidden="true"></span>
       <span>{{ r.promedio | replace: ".", "," }} de 5 en Google, {{ r.cantidad }} reseñas</span>
     </p>
-    <ul class="home-resenas-lista">
+    <ul class="home-resenas-lista" tabindex="0" aria-label="Reseñas">
       {% for x in r.resenas %}
       <li>
         <figure>

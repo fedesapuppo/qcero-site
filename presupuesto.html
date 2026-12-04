@@ -36,7 +36,7 @@ resumen: Completá lo que sepas. Con estos datos te cotizamos más rápido y con
       <legend>Color de las aberturas</legend>
       <ul class="form-colores">
         {% for c in site.data.colores %}
-        <li><label class="form-color"><input type="radio" name="color" value="{{ c.nombre }}">{% include img.html src=c.imagen alt="" sizes="(min-width: 600px) 120px, 33vw" %}<span>{{ c.nombre }}</span></label></li>
+        <li><label class="form-color"><input type="radio" name="color" value="{{ c.nombre }}">{% include img.html src=c.imagen alt="" fondo=c.tono chico=480 sizes="(min-width: 600px) 120px, 33vw" %}<span>{{ c.nombre }}</span></label></li>
         {% endfor %}
       </ul>
       <div class="form-campo">

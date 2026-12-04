@@ -12,7 +12,7 @@ def nombre(original):
 
 def convertir(original, final):
     fuente = os.path.join(ORIGEN, original)
-    for carpeta, ancho in (("", 1600), ("s", 640)):
+    for carpeta, ancho in (("", 1600), ("s", 800)):
         salida = os.path.join(DESTINO, carpeta, final)
         if os.path.exists(salida):
             continue

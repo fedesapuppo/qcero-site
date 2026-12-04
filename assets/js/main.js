@@ -1,16 +1,35 @@
 (function () {
   var visor = document.querySelector(".visor");
   if (visor && visor.showModal) {
-    var foto = visor.querySelector("img");
+    var foto = document.createElement("img");
+    foto.alt = "";
+    visor.appendChild(foto);
     document.addEventListener("click", function (e) {
       var enlace = e.target.closest("[data-ampliar]");
       if (!enlace) return;
       e.preventDefault();
-      foto.src = enlace.href;
-      foto.alt = (enlace.querySelector("img") || {}).alt || "";
+      var mini = enlace.querySelector("img");
+      var grande = enlace.href;
+      foto.alt = mini ? mini.alt : "";
+      foto.src = mini && mini.complete ? mini.currentSrc || mini.src : grande;
+      if (foto.src !== grande) {
+        var carga = new Image();
+        carga.onload = function () { if (visor.open && visor.dataset.foto === grande) foto.src = grande; };
+        carga.src = grande;
+      }
+      visor.dataset.foto = grande;
       visor.showModal();
     });
     visor.addEventListener("click", function (e) { if (e.target === visor) visor.close(); });
+  }
+
+  var menu = document.querySelector(".nav-movil");
+  if (menu) {
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape" || !menu.open) return;
+      menu.open = false;
+      menu.querySelector("summary").focus();
+    });
   }
 
   var parametros = new URLSearchParams(location.search);

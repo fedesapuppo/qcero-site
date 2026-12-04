@@ -1,4 +1,5 @@
 ---
+layout: null
 ---
 @font-face { font-family: "Outfit"; src: url("{{ '/assets/fonts/outfit.woff2' | relative_url }}") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 :root {
@@ -24,7 +25,7 @@ h1, h2, h3 { font-family: var(--titulos); font-weight: 800; line-height: 1.1; co
 h1 { font-size: clamp(2.1rem, 7vw, 3.8rem); }
 h2 { font-size: clamp(1.7rem, 4.5vw, 2.4rem); }
 h3 { font-size: 1.4rem; }
-:focus-visible { outline: 3px solid var(--naranja); outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--negro); outline-offset: 3px; box-shadow: 0 0 0 3px var(--blanco); }
 
 .contenedor { width: 100%; max-width: var(--ancho); margin: 0 auto; padding: 0 16px; }
 @media (min-width: 700px) { .contenedor { padding: 0 32px; } }
@@ -43,7 +44,7 @@ h3 { font-size: 1.4rem; }
 .oculto { position: absolute; left: -9999px; }
 
 .logo { display: inline-flex; align-items: center; gap: 8px; font-family: var(--titulos); text-decoration: none; }
-.logo-q { width: 40px; height: 40px; }
+.logo-q { width: auto; height: 40px; }
 .logo-cero { font-size: 30px; font-weight: 200; color: var(--negro); letter-spacing: .02em; line-height: 1; }
 .pie .logo-cero { color: var(--blanco); }
 
@@ -56,20 +57,20 @@ h3 { font-size: 1.4rem; }
 .enlace { font-weight: 600; }
 .enlace::after { content: " →"; }
 
-.cabecera { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--linea); }
+.cabecera { position: sticky; top: 0; z-index: 20; background: var(--blanco); border-bottom: 1px solid var(--linea); }
 .cabecera-fila { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
 .marca { text-decoration: none; }
 .nav-escritorio { display: none; }
 .cabecera-fila { gap: 8px; }
 .cabecera-presupuesto { margin-left: auto; min-height: 44px; padding: 6px 10px; font-size: .82rem; white-space: nowrap; }
 .cabecera .logo { gap: 6px; }
-.cabecera .logo-q { width: 32px; height: 32px; }
+.cabecera .logo-q { height: 32px; }
 .cabecera .logo-cero { font-size: 24px; }
 .cabecera .nav-movil summary { width: 44px; height: 44px; }
 @media (min-width: 420px) {
   .cabecera-presupuesto { padding: 6px 14px; font-size: .92rem; }
   .cabecera .logo { gap: 8px; }
-  .cabecera .logo-q { width: 40px; height: 40px; }
+  .cabecera .logo-q { height: 40px; }
   .cabecera .logo-cero { font-size: 30px; }
 }
 .nav-movil summary { list-style: none; cursor: pointer; width: 48px; height: 48px; display: grid; place-content: center; gap: 5px; }
@@ -139,8 +140,9 @@ h3 { font-size: 1.4rem; }
 .tarjeta-texto span { color: var(--gris); font-size: .97rem; line-height: 1.5; }
 .colores .tarjeta img { aspect-ratio: 1; }
 
-.saltos { display: flex; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -16px; padding: 24px 16px 0 0; gap: 8px; }
-@media (min-width: 600px) { .saltos { flex-wrap: wrap; overflow: visible; margin-right: 0; padding-right: 0; } }
+.saltos { display: flex; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -16px; padding: 24px 48px 0 0; gap: 8px; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 48px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 48px), transparent); }
+.saltos::-webkit-scrollbar { display: none; }
+@media (min-width: 600px) { .saltos { flex-wrap: wrap; overflow: visible; margin-right: 0; padding-right: 0; -webkit-mask-image: none; mask-image: none; } }
 .saltos a { flex: none; min-height: 44px; display: inline-flex; align-items: center; padding: 8px 16px; border: 1px solid var(--linea); border-radius: 999px; text-decoration: none; color: var(--negro); font-weight: 500; }
 .saltos a:hover { border-color: var(--naranja); }
 section[id] { scroll-margin-top: 80px; }
@@ -219,8 +221,8 @@ blockquote { font-family: var(--titulos); font-size: clamp(1.5rem, 4vw, 2.2rem);
 .formulario input:not([type=checkbox]):not([type=radio]), .formulario select, .formulario textarea { font: inherit; padding: 12px 14px; min-height: 48px; border: 1px solid #c9c4bd; border-radius: 8px; background: var(--blanco); width: 100%; }
 .formulario input:focus, .formulario select:focus, .formulario textarea:focus { border-color: var(--naranja); outline: 2px solid var(--naranja); outline-offset: 0; }
 .formulario .check { display: flex; align-items: center; gap: 10px; font-weight: 400; }
-.formulario .check input { width: 20px; height: 20px; accent-color: var(--naranja); }
-.opciones { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0; }
+.formulario .check input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--naranja); }
+.opciones { display: flex; flex-wrap: wrap; gap: 4px 32px; margin: 0; }
 .etiqueta-grupo { font-weight: 500; margin: 0; }
 .nota { color: var(--gris); }
 
@@ -230,7 +232,7 @@ blockquote { font-family: var(--titulos); font-size: clamp(1.5rem, 4vw, 2.2rem);
 .pie-grilla { display: grid; gap: 24px; }
 @media (min-width: 700px) { .pie-grilla { grid-template-columns: repeat(4, 1fr); } }
 .pie-legal { border-top: 1px solid #333; margin-top: 32px; padding-top: 16px; font-size: .85rem; }
-.pie-legal { padding-bottom: 72px; }
+.pie-legal { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
 .pie p { margin: 0 0 8px; }
 
 .whatsapp-flotante { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 30; width: 56px; height: 56px; border-radius: 50%; background: #25d366; color: var(--blanco); display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0,0,0,.25); }

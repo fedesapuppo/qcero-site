@@ -1,60 +1,80 @@
 - nombre: Blanco
   slug: blanco
   imagen: 2021-08-blanco.webp
+  tono: "#dfdad1"
 - nombre: Alpine
   slug: alpine
   imagen: color-alpine.webp
+  tono: "#bdbab3"
 - nombre: Peltre
   slug: peltre
   imagen: color-peltre.webp
+  tono: "#9b9890"
 - nombre: Goldbronze
   slug: goldbronze
   imagen: color-goldbronze.webp
+  tono: "#433b27"
 - nombre: Jet Black
   slug: jet-black
   imagen: color-jet-black.webp
+  tono: "#181818"
 - nombre: Mattex Kitami
   slug: mattex-kitami
   imagen: color-mattex-kitami.webp
+  tono: "#222c2f"
 - nombre: Toffee
   slug: toffee
   imagen: color-toffee.webp
+  tono: "#5e4d3b"
 - nombre: Golden Oak
   slug: golden-oak
   imagen: color-golden-oak.webp
+  tono: "#6d4817"
 - nombre: Turner Oak
   slug: turner-oak
   imagen: color-turner-oak.webp
+  tono: "#937a5c"
 - nombre: Grey Oak
   slug: grey-oak
   imagen: color-grey-oak.webp
+  tono: "#81786c"
 - nombre: Gris grafito
   slug: gris-grafito
   imagen: color-gris-grafito.webp
+  tono: "#3a3c3d"
 - nombre: Wengue
   slug: wengue
   imagen: color-wengue.webp
+  tono: "#24160e"
 - nombre: Nogal
   slug: nogal
   imagen: color-nogal.webp
+  tono: "#412c16"
 - nombre: Lenga
   slug: lenga
   imagen: color-lenga.webp
+  tono: "#78552c"
 - nombre: Natural Oak
   slug: natural-oak
   imagen: color-natural-oak.webp
+  tono: "#c19b4f"
 - nombre: Brown Matt
   slug: brown-matt
   imagen: 2021-10-brown-matt.webp
+  tono: "#56544b"
 - nombre: Cherry
   slug: cherry
   imagen: 2021-10-cherry.webp
+  tono: "#965448"
 - nombre: Gris metalizado
   slug: gris-metalizado
   imagen: 2021-10-gris-metalizado.webp
+  tono: "#969796"
 - nombre: Sapelli
   slug: sapelli
   imagen: 2021-10-sapelli.webp
+  tono: "#6e4941"
 - nombre: Sipo
   slug: sipo
   imagen: 2021-10-sipo.webp
+  tono: "#98624c"

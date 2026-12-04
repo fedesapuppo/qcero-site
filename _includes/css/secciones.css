@@ -1,5 +1,5 @@
-.serv-intro { padding-top: 24px; padding-bottom: 8px; }
-.serv-destacado { font-size: 1.2rem; line-height: 1.55; color: var(--tinta); max-width: 46rem; margin: 0; }
+.serv-intro { padding-top: 24px; padding-bottom: 40px; }
+.serv-destacado { color: var(--tinta); max-width: 46rem; margin: 0; }
 .serv-ancho { max-width: 46rem; }
 .serv-bloque { display: grid; gap: 24px; align-items: center; }
 .serv-bloque-texto { max-width: 46rem; }
