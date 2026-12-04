@@ -69,9 +69,9 @@ redirect_from:
     <h2>Colores</h2>
     <p class="bajada">Blancos, lisos y símil madera. Mirá cada color en obras reales.</p>
     <ul class="muestras">
-      {% assign colores = site.colores | sort: "orden" %}
+      {% assign colores = site.data.colores %}
       {% for c in colores %}
-      <li><a href="{{ c.url | relative_url }}">{% include img.html src=c.muestra alt="" sizes="96px" %}<span>{{ c.title }}</span></a></li>
+      <li><a href="{{ '/productos/' | relative_url }}#colores">{% include img.html src=c.imagen alt="" sizes="96px" %}<span>{{ c.nombre }}</span></a></li>
       {% endfor %}
     </ul>
   </div>

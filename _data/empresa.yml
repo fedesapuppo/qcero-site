@@ -5,7 +5,8 @@ whatsapp_texto: Hola, quiero consultar por aberturas de PVC.
 
 sucursales:
   - nombre: Alta Gracia
-    direccion: Colectora Ruta 5 km 27, Guillermo Almada 1015
+    principal: true
+    direccion: Guillermo Almada 1015, Ruta 5
     localidad: Alta Gracia, Córdoba
     telefono: "+54 3547 512299"
     mapa: https://www.google.com/maps/search/?api=1&query=Qcero+Aberturas+de+PVC+Alta+Gracia
@@ -13,7 +14,8 @@ sucursales:
 
 proximamente:
   - nombre: Córdoba
-    texto: Abrimos una nueva sucursal en Córdoba en 2027.
+    texto: Próximamente nueva ubicación en Córdoba.
+    whatsapp_texto: Hola, quiero consultar por la nueva ubicación en Córdoba.
 
 redes:
   - nombre: Instagram

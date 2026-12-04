@@ -1,5 +1,5 @@
 title: Qcero
-description: Fábrica de aberturas de PVC en Alta Gracia, Córdoba. Diseñamos, medimos, fabricamos y colocamos.
+description: Aberturas de PVC a medida en Alta Gracia, Córdoba. Diseñamos, medimos, fabricamos y colocamos al milímetro.
 lang: es-AR
 url: https://fedesapuppo.github.io
 baseurl: /qcero-site
@@ -12,20 +12,15 @@ collections:
   productos:
     output: true
     permalink: /:name/
-  servicios:
+  tecnologia:
     output: true
     permalink: /:name/
-  colores:
-    output: true
-    permalink: /colores/:name/
 
 defaults:
   - scope: { type: productos }
     values: { layout: producto }
-  - scope: { type: servicios }
-    values: { layout: producto }
-  - scope: { type: colores }
-    values: { layout: color }
+  - scope: { type: tecnologia }
+    values: { layout: tecnologia }
   - scope: { path: "" }
     values: { layout: pagina }
 

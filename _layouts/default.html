@@ -12,9 +12,7 @@
   <meta property="og:locale" content="es_AR">
   {% if page.url == "/" %}{% assign s = site.data.empresa.sucursales | first %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Qcero","description":{{ site.description | jsonify }},"url":{{ '/' | absolute_url | jsonify }},"email":{{ site.data.empresa.email | jsonify }},"telephone":{{ s.telefono | jsonify }},"address":{"@type":"PostalAddress","streetAddress":{{ s.direccion | jsonify }},"addressLocality":"Alta Gracia","addressRegion":"Córdoba","addressCountry":"AR"},"sameAs":{{ site.data.empresa.redes | map: "url" | jsonify }}}</script>{% endif %}
   <link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="{{ '/assets/fonts/outfit.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 </head>
 <body>
@@ -24,13 +22,12 @@
       <a class="marca" href="{{ '/' | relative_url }}" aria-label="Qcero, inicio">{% include logo.html %}</a>
       <nav class="nav-escritorio" aria-label="Principal">
         {% for item in site.data.menu %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.titulo }}</a>{% endfor %}
-        <a class="boton boton-chico" href="{{ '/presupuesto/' | relative_url }}">Pedir presupuesto</a>
       </nav>
+      <a class="boton boton-chico cabecera-presupuesto" href="{{ '/presupuesto/' | relative_url }}">Pedí tu presupuesto</a>
       <details class="nav-movil">
-        <summary aria-label="Abrir menú"><span></span><span></span><span></span></summary>
-        <nav aria-label="Principal">
-          {% for item in site.data.menu %}<a href="{{ item.url | relative_url }}">{{ item.titulo }}</a>{% endfor %}
-          <a class="boton" href="{{ '/presupuesto/' | relative_url }}">Pedir presupuesto</a>
+        <summary aria-label="Menú"><span></span><span></span><span></span></summary>
+        <nav aria-label="Principal, móvil">
+          {% for item in site.data.menu %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.titulo }}</a>{% endfor %}
         </nav>
       </details>
     </div>
@@ -44,19 +41,22 @@
     <div class="contenedor pie-grilla">
       <div>
         {% include logo.html %}
-        <p>Fábrica de aberturas de PVC. Diseñamos, medimos, fabricamos y colocamos.</p>
+        <p>Confort y precisión en cada proyecto.</p>
       </div>
       {% for s in site.data.empresa.sucursales %}
       <div>
         <h2>{{ s.nombre }}</h2>
         <p>{{ s.direccion }}<br>{{ s.localidad }}</p>
         <p><a href="tel:{{ s.telefono | remove: ' ' }}">{{ s.telefono }}</a></p>
+        {% if s.horario %}<p>{{ s.horario }}</p>{% endif %}
+        <p><a href="{{ s.mapa }}" rel="noopener">Cómo llegar</a></p>
       </div>
       {% endfor %}
       {% for p in site.data.empresa.proximamente %}
       <div>
         <h2>{{ p.nombre }} <span class="etiqueta">Próximamente</span></h2>
         <p>{{ p.texto }}</p>
+        <p><a href="{% include wa-url.html texto=p.whatsapp_texto %}" rel="noopener">Consultar por WhatsApp</a></p>
       </div>
       {% endfor %}
       <div>

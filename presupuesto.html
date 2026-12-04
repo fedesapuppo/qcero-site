@@ -29,7 +29,7 @@ resumen: Completá lo que sepas. Con estos datos te cotizamos más rápido y con
     </p>
     <label>Producto que te interesa <input name="producto" list="lista-productos" placeholder="Por ejemplo, Corredizas"></label>
     <datalist id="lista-productos">{% assign ps = site.productos | sort: "title" %}{% for p in ps %}<option value="{{ p.title }}">{% endfor %}</datalist>
-    <label>Color <select name="color"><option value="">Todavía no sé</option>{% assign cs = site.colores | sort: "orden" %}{% for c in cs %}<option>{{ c.title }}</option>{% endfor %}</select></label>
+    <label>Color <select name="color"><option value="">Todavía no sé</option>{% for c in site.data.colores %}<option>{{ c.nombre }}</option>{% endfor %}</select></label>
     <label>Cantidad de aberturas, aproximada <input name="cantidad" type="number" min="1" inputmode="numeric"></label>
     <label>Medidas y comentarios <textarea name="detalle" rows="5" placeholder="Por ejemplo: 2 ventanas de 1,50 × 1,10 m y una puerta-ventana de 2,00 × 2,20 m"></textarea></label>
     <label>Planos o fotos (opcional) <input type="file" name="archivo" accept="image/*,.pdf"></label>

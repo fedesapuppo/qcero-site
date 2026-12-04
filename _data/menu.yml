@@ -1,10 +1,14 @@
+- titulo: Home
+  url: /
 - titulo: Productos
   url: /productos/
+- titulo: Tecnología PVC
+  url: /tecnologia-pvc/
 - titulo: Servicios
   url: /servicios/
-- titulo: Colores
-  url: /colores/
-- titulo: Ahorro energético
-  url: /ahorro-energetico/
+- titulo: Obras
+  url: /obras/
+- titulo: Profesionales
+  url: /profesionales/
 - titulo: Contacto
   url: /contacto/
