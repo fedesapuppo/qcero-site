@@ -7,84 +7,107 @@ redirect_from:
   - /pagina-ejemplo/
   - /publicidad-lateral/
 ---
-<section class="hero">
+<section class="hero home-hero">
   {% include img.html src=page.imagen alt="Living con grandes aberturas de PVC Qcero" loading="eager" sizes="100vw" class="hero-fondo" %}
-  <div class="contenedor hero-texto">
-    <p class="antetitulo">Fábrica de aberturas de PVC</p>
-    <h1>Construimos tu hogar</h1>
-    <p class="bajada">Diseñamos, medimos, fabricamos y colocamos tus aberturas. Un solo equipo de principio a fin.</p>
-    <div class="botones">
-      <a class="boton" href="{{ '/presupuesto/' | relative_url }}">Pedir presupuesto</a>
-      <a class="boton boton-claro" href="{{ '/productos/' | relative_url }}">Ver productos</a>
+  <div class="contenedor hero-texto home-hero-texto">
+    <h1>Confort y precisión en cada proyecto.</h1>
+    <p class="bajada">Aberturas de PVC pensadas para disfrutar.</p>
+    <div class="botones home-hero-botones">
+      <a class="boton" href="{{ '/presupuesto/' | relative_url }}">Pedí tu presupuesto</a>
+      <a class="home-hero-enlace" href="{{ '/productos/' | relative_url }}">Ver productos</a>
     </div>
   </div>
 </section>
 
 {% for p in site.data.empresa.proximamente %}
-<p class="aviso"><strong>Próximamente</strong> {{ p.texto }}</p>
+<p class="aviso home-aviso">{{ p.texto }} <a href="{% include wa-url.html texto=p.whatsapp_texto %}" rel="noopener">Consultanos por WhatsApp</a></p>
 {% endfor %}
 
 <section class="seccion contenedor">
-  <h2>Servicio integral</h2>
-  <p class="bajada">Nos ocupamos de todo, vos disfrutás el proceso.</p>
-  <ol class="pasos">
-    <li><a href="{{ '/disenamos-y-asesoramos/' | relative_url }}"><span>1</span><strong>Diseñamos</strong>Asesoramos a vos y a tu arquitecto.</a></li>
-    <li><a href="{{ '/medimos-en-obra/' | relative_url }}"><span>2</span><strong>Medimos en obra</strong>Resolvemos cada detalle técnico.</a></li>
-    <li><a href="{{ '/fabricamos/' | relative_url }}"><span>3</span><strong>Fabricamos</strong>En nuestra planta, a medida.</a></li>
-    <li><a href="{{ '/colocacion/' | relative_url }}"><span>4</span><strong>Colocamos</strong>Al milímetro, con seguimiento.</a></li>
-  </ol>
+  <h2>Beneficios</h2>
+  <ul class="beneficios home-beneficios">
+    {% for b in site.data.beneficios %}<li><strong>{{ b.titulo }}</strong>{{ b.texto }}</li>{% endfor %}
+  </ul>
+  <p><a class="enlace" href="{{ '/ahorro-energetico/' | relative_url }}">Cómo ahorrás energía</a></p>
 </section>
 
 <section class="seccion fondo-suave">
   <div class="contenedor">
-    <h2>Productos</h2>
-    <div class="grilla">
-      {% for c in site.data.categorias %}
-      {% assign primero = site.productos | where: "categoria", c.slug | sort: "orden" | first %}
-      {% if primero %}
-      <a class="tarjeta" href="{{ '/productos/' | relative_url }}#{{ c.slug }}">
-        {% if primero.imagen %}{% include img.html src=primero.imagen alt=c.nombre sizes="(min-width: 900px) 33vw, (min-width: 600px) 50vw, 100vw" %}{% endif %}
-        <span class="tarjeta-texto"><strong>{{ c.nombre }}</strong><span>{{ c.texto }}</span></span>
-      </a>
-      {% endif %}
-      {% endfor %}
-    </div>
+    <h2>¿Por qué Qcero?</h2>
+    <p class="home-eslogan">Confort y precisión en cada proyecto.</p>
+    <p class="bajada">Nos ocupamos de todo, vos disfrutás el proceso.</p>
+    <ol class="pasos">
+      <li><a href="{{ '/servicios/' | relative_url }}"><span>1</span><strong>Diseñamos</strong>Asesoramos a vos y a tu arquitecto.</a></li>
+      <li><a href="{{ '/servicios/' | relative_url }}"><span>2</span><strong>Medimos</strong>Resolvemos cada detalle técnico en obra.</a></li>
+      <li><a href="{{ '/servicios/' | relative_url }}"><span>3</span><strong>Fabricamos</strong>En nuestra planta, a medida.</a></li>
+      <li><a href="{{ '/servicios/' | relative_url }}"><span>4</span><strong>Colocamos al milímetro</strong>Con seguimiento hasta el final.</a></li>
+    </ol>
   </div>
 </section>
 
-<section class="seccion contenedor ahorro">
-  <div>
-    <p class="cifra">50%</p>
-    <h2>Menos gasto de energía</h2>
-    <p>Las aberturas de PVC aíslan el frío y el calor, no condensan y cumplen los estándares internacionales de sustentabilidad.</p>
-    <a class="enlace" href="{{ '/ahorro-energetico/' | relative_url }}">Cómo ahorrás energía</a>
+<section class="seccion contenedor">
+  <h2>Productos</h2>
+  <div class="grilla">
+    {% for c in site.data.categorias %}
+    {% assign primero = site.productos | where: "categoria", c.slug | sort: "orden" | first %}
+    {% assign foto = nil %}
+    {% if primero.imagen %}
+    {% assign ruta = '/assets/img/' | append: primero.imagen %}
+    {% assign foto = site.static_files | where: "path", ruta | first %}
+    {% endif %}
+    <a class="tarjeta" href="{{ '/productos/' | relative_url }}#{{ c.slug }}">
+      {% if foto %}{% include img.html src=primero.imagen alt="" sizes="(min-width: 900px) 33vw, (min-width: 600px) 50vw, 100vw" %}{% endif %}
+      <span class="tarjeta-texto"><strong>{{ c.nombre }}</strong><span>{{ c.texto }}</span></span>
+    </a>
+    {% endfor %}
   </div>
-  <ul class="beneficios">
-    {% for b in site.data.beneficios limit: 4 %}<li><strong>{{ b.titulo }}</strong>{{ b.texto }}</li>{% endfor %}
-  </ul>
 </section>
 
-<section class="seccion fondo-oscuro">
+{% if site.data.obras.size > 0 %}
+<section class="seccion fondo-suave">
   <div class="contenedor">
-    <h2>Colores</h2>
-    <p class="bajada">Blancos, lisos y símil madera. Mirá cada color en obras reales.</p>
-    <ul class="muestras">
-      {% assign colores = site.data.colores %}
-      {% for c in colores %}
-      <li><a href="{{ '/productos/' | relative_url }}#colores">{% include img.html src=c.imagen alt="" sizes="96px" %}<span>{{ c.nombre }}</span></a></li>
+    <h2>Obras</h2>
+    <p class="bajada">Así quedan nuestras aberturas en obras reales.</p>
+    <ul class="home-obras">
+      {% for o in site.data.obras limit: 6 %}
+      <li>{% include img.html src=o.imagen alt=o.alt sizes="(min-width: 900px) 33vw, 50vw" %}</li>
       {% endfor %}
     </ul>
+    <div class="botones"><a class="boton boton-claro" href="{{ '/obras/' | relative_url }}">Ver todas las obras</a></div>
   </div>
 </section>
+{% endif %}
 
-<section class="seccion contenedor calidad">
-  <h2>Nuestro sello de calidad</h2>
-  <ul class="sellos">
-    <li><img src="{{ '/assets/img/sellos/ekoglass.webp' | relative_url }}" alt="Ekoglass" loading="lazy"></li>
-    <li><img src="{{ '/assets/img/sellos/ley-13059.webp' | relative_url }}" alt="Ley 13.059 de acondicionamiento térmico" loading="lazy"></li>
-    <li><img src="{{ '/assets/img/sellos/iso.webp' | relative_url }}" alt="Normas ISO" loading="lazy"></li>
-  </ul>
-  <blockquote>«El placer de disfrutar lo que está bien hecho»</blockquote>
+{% if site.data.empresa.proveedor_logo %}
+<section class="seccion contenedor home-proveedor">
+  <img src="{{ '/assets/img/' | append: site.data.empresa.proveedor_logo | relative_url }}" alt="{{ site.data.empresa.proveedor_nombre | default: 'Logo del proveedor' | escape }}" loading="lazy">
 </section>
+{% endif %}
+
+{% assign r = site.data.resenas %}
+{% if r.resenas and r.resenas.size > 0 %}
+<section class="seccion home-resenas" aria-labelledby="home-resenas-titulo">
+  <div class="contenedor">
+    <h2 id="home-resenas-titulo">Lo que dicen nuestros clientes</h2>
+    <p class="home-promedio">
+      <span class="home-promedio-cifra" aria-hidden="true">{{ r.promedio | replace: ".", "," }}</span>
+      <span class="home-estrellas" style="--valor: {{ r.promedio | divided_by: 5.0 | times: 100 }}%" aria-hidden="true"></span>
+      <span>{{ r.promedio | replace: ".", "," }} de 5 en Google, {{ r.cantidad }} reseñas</span>
+    </p>
+    <ul class="home-resenas-lista">
+      {% for x in r.resenas %}
+      <li>
+        <figure>
+          <p class="home-estrellas" style="--valor: {{ x.estrellas | divided_by: 5.0 | times: 100 }}%" role="img" aria-label="{{ x.estrellas }} de 5 estrellas"></p>
+          <blockquote>{{ x.texto }}</blockquote>
+          <figcaption>{{ x.nombre }}</figcaption>
+        </figure>
+      </li>
+      {% endfor %}
+    </ul>
+    <p><a class="enlace" href="{{ r.url }}" rel="noopener">Ver todas en Google</a></p>
+  </div>
+</section>
+{% endif %}
 
 {% include cta.html %}

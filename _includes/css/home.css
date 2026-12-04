@@ -1,0 +1,53 @@
+.home-hero { min-height: min(calc(100vh - 64px), 760px); min-height: min(calc(100svh - 64px), 760px); }
+.home-hero-texto { padding-top: 32px; padding-bottom: 32px; }
+.home-hero h1 { font-size: clamp(2rem, 8.5vw, 4.2rem); max-width: 14em; margin-bottom: .3em; }
+.home-hero .bajada { margin: 0; font-size: clamp(1.15rem, 3vw, 1.5rem); }
+.home-hero-botones { align-items: center; gap: 8px 20px; }
+.home-hero-enlace { display: inline-flex; align-items: center; min-height: 48px; color: var(--blanco); font-weight: 600; text-underline-offset: 4px; }
+.home-hero-enlace::after { content: " →"; white-space: pre; }
+@media (min-width: 900px) { .home-hero-texto { padding-bottom: 72px; } }
+.home-aviso a { color: var(--blanco); font-weight: 600; display: inline-block; padding: 4px 0; }
+
+.home-beneficios { margin-bottom: 24px; }
+@media (min-width: 900px) { .home-beneficios { grid-template-columns: repeat(3, 1fr); } }
+
+.home-eslogan { font-family: var(--titulos); font-weight: 200; font-size: clamp(1.6rem, 5vw, 2.4rem); line-height: 1.2; color: var(--negro); margin: 0 0 12px; }
+
+.home-obras { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 900px) { .home-obras { grid-template-columns: repeat(3, 1fr); gap: 12px; } }
+.home-obras img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
+
+.home-proveedor { text-align: center; }
+.home-proveedor img { display: inline-block; max-height: 80px; width: auto; }
+
+.home-promedio { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 0 0 24px; color: var(--gris); }
+.home-promedio-cifra { font-family: var(--titulos); font-weight: 800; font-size: 2.6rem; line-height: 1; color: var(--negro); }
+.home-estrellas { --valor: 100%; display: inline-block; margin: 0; font-size: 1.3rem; line-height: 1; letter-spacing: 2px; background: linear-gradient(90deg, #f5a623 var(--valor), #d6d1ca var(--valor)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.home-estrellas::before { content: "★★★★★"; }
+.home-resenas-lista { list-style: none; padding: 0 16px 12px 0; margin: 0 -16px 16px 0; display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+.home-resenas-lista li { flex: 0 0 85%; scroll-snap-align: start; }
+.home-resenas-lista figure { margin: 0; height: 100%; padding: 20px; background: var(--suave); border-radius: var(--radio); display: flex; flex-direction: column; gap: 12px; }
+.home-resenas-lista blockquote { margin: 0; font-family: var(--texto); font-size: 1rem; line-height: 1.6; color: var(--tinta); flex: 1; }
+.home-resenas-lista figcaption { font-weight: 700; color: var(--negro); }
+@media (min-width: 600px) { .home-resenas-lista li { flex-basis: 60%; } }
+@media (min-width: 900px) {
+  .home-resenas-lista { display: grid; grid-template-columns: repeat(3, 1fr); overflow: visible; margin-right: 0; padding-right: 0; gap: 20px; }
+}
+
+.obras-grilla { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 8px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 700px) { .obras-grilla { grid-template-columns: repeat(3, 1fr); gap: 12px; } }
+@media (min-width: 1100px) { .obras-grilla { grid-template-columns: repeat(4, 1fr); } }
+.obras-grilla a { display: block; border-radius: 6px; overflow: hidden; }
+.obras-grilla img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: opacity .15s; }
+.obras-grilla a:hover img { opacity: .85; }
+
+.cont-grilla { display: grid; gap: 40px; }
+.cont-grilla > * { min-width: 0; }
+@media (min-width: 900px) { .cont-grilla { grid-template-columns: 1fr 1.3fr; align-items: start; } }
+.cont-datos h2 { font-size: 1.6rem; margin-top: 32px; }
+.cont-datos h2:first-child { margin-top: 0; }
+.cont-datos p { margin: 0 0 8px; }
+.cont-datos .botones { margin: 0 0 16px; }
+.cont-datos a:not(.boton) { display: inline-block; padding: 6px 0; }
+.cont-sede { display: block; font-family: var(--texto); font-size: .85rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--naranja-osc); margin-top: 4px; }
+.cont-mapa { display: block; width: 100%; max-width: 100%; }

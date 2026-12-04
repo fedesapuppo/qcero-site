@@ -1,0 +1,38 @@
+---
+title: Tecnología PVC
+permalink: /tecnologia-pvc/
+resumen: "Toda la información técnica de nuestras aberturas, en un solo lugar: perfiles, herrajes, vidrios y ahorro energético."
+redirect_from:
+  - /area-tecnica/
+---
+{% assign perfiles = site.tecnologia | where: "grupo", "perfiles" | sort: "orden" %}
+{% assign herrajes = site.tecnologia | where: "grupo", "herrajes" | sort: "orden" %}
+{% assign vidrios = site.tecnologia | where: "grupo", "vidrios" | sort: "orden" %}
+{% assign ahorro = site.tecnologia | where: "grupo", "ahorro" | sort: "orden" %}
+
+<section class="seccion tec-grupo" aria-labelledby="tec-perfiles">
+  <h2 id="tec-perfiles">Perfiles de PVC</h2>
+  <p class="bajada">Todas las líneas que usamos para fabricar nuestras aberturas.</p>
+  <div class="grilla">{% for item in perfiles %}{% include tarjeta.html item=item %}{% endfor %}</div>
+</section>
+
+<section class="seccion tec-grupo" aria-labelledby="tec-herrajes">
+  <h2 id="tec-herrajes">Herrajes multipunto</h2>
+  <div class="grilla">{% for item in herrajes %}{% include tarjeta.html item=item %}{% endfor %}</div>
+</section>
+
+<section class="seccion tec-grupo" aria-labelledby="tec-vidrios">
+  <h2 id="tec-vidrios">Vidrios DVH</h2>
+  <div class="grilla">{% for item in vidrios %}{% include tarjeta.html item=item %}{% endfor %}</div>
+</section>
+
+<section class="seccion tec-grupo" aria-labelledby="tec-ahorro">
+  <h2 id="tec-ahorro">Ahorro energético</h2>
+  <div class="grilla">{% for item in ahorro %}{% include tarjeta.html item=item %}{% endfor %}</div>
+</section>
+
+<section class="seccion tec-grupo">
+  <div class="botones">
+    <a class="boton" href="{{ '/presupuesto/' | relative_url }}">Pedí tu presupuesto</a>
+  </div>
+</section>

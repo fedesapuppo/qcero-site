@@ -1,7 +1,7 @@
 ---
 title: Vidrios DVH
-categoria: complementos
-orden: 3
+grupo: vidrios
+orden: 5
 resumen: "Doble vidriado hermético a medida, con mejor aislación térmica y acústica que el vidrio simple."
 imagen: 2021-06-qcero-vidrios.webp
 galeria:
@@ -11,21 +11,41 @@ puntos:
   - Factor K de 2,80 W/m²°C en DVH 4/12/4
   - Factor K de 1,50 W/m²°C con argón y LowE
   - 41 dB de STC con DVH 4+4 PVB y cámara de 12 mm
+  - Cada presupuesto propone el espesor que exige la ley
+redirect_from:
+  - /vidrios/
 ---
 
-### Qué es un DVH
+## Qué es un DVH
 
-El doble vidriado hermético Ekoglass es un componente prefabricado. Está formado por dos o más vidrios float planos y paralelos, separados por un espaciador y sellados herméticamente en todo el perímetro. Encierra una cámara de aire deshidratado o de gases inertes que mejora el comportamiento térmico y acústico (Normas IRAM 12598-1).
+El doble vidriado hermético Ekoglass es un componente prefabricado. Está formado por dos o más vidrios float planos y paralelos, separados por un espaciador y sellados herméticamente en todo el perímetro.
 
-Sus beneficios son ahorro de energía, seguridad, costo beneficio y durabilidad.
+Encierra una cámara de aire deshidratado o de gases inertes que mejora el comportamiento térmico y acústico (Normas IRAM 12598-1).
 
-### Composición
+Sus beneficios:
 
-El DVH siempre se fabrica a medida. Llega a la obra o al fabricante de aberturas listo para instalar. El espesor y el tipo de vidrio dependen de la presión del viento y del tamaño del paño. También dependen de los requisitos de control solar, aislamiento acústico, seguridad y protección.
+- Ahorro de energía.
+- Seguridad.
+- Costo beneficio.
+- Durabilidad.
 
-El espesor total es la suma de los vidrios más el ancho de la cámara de aire. Las cámaras usuales son de 9, 12 y 15 mm. El espesor total más usado en la construcción va de 15 a 28 mm, según las dimensiones. Con paños grandes puede llegar a 35 mm.
+## Composición
 
-### Aislación térmica
+El DVH siempre se fabrica a medida. Llega a la obra o al fabricante de aberturas listo para instalar.
+
+El espesor y el tipo de vidrio dependen de:
+
+- La presión del viento.
+- El tamaño del paño.
+- Los requisitos de control solar, aislamiento acústico, seguridad y protección.
+
+El espesor total es la suma de los vidrios más el ancho de la cámara de aire.
+
+- Las cámaras usuales son de 9, 12 y 15 mm.
+- El espesor total más usado en la construcción va de 15 a 28 mm, según las dimensiones.
+- Con paños grandes puede llegar a 35 mm.
+
+## Aislación térmica
 
 El DVH duplica la aislación térmica del vidrio simple. Algunas regiones o proyectos necesitan más, así que el DVH admite variantes en sus componentes para bajar aún más el factor K, o transmitancia térmica.
 
@@ -41,9 +61,11 @@ En climas templados cálidos, o en fachadas con mucha radiación solar directa e
 | DVH con argón 4/12/4 LowE | 1,50 W/m²°C |
 | TVH con argón 4/12/4 LowE/12/4 LowE | 0,80 W/m²°C |
 
-### Aislación acústica
+## Aislación acústica
 
-La acústica es un tema complejo que requiere un desarrollo más amplio. Aun así, estos criterios orientativos ayudan a especificar un DVH que mejore la aislación acústica de las ventanas. Como el DVH tiene dos caras, se pueden combinar distintos vidrios para controlar las frecuencias de sonido presentes en los ámbitos urbanos.
+La acústica es un tema complejo que requiere un desarrollo más amplio. Aun así, estos criterios orientativos ayudan a especificar un DVH que mejore la aislación acústica de las ventanas.
+
+Como el DVH tiene dos caras, se pueden combinar distintos vidrios para controlar las frecuencias de sonido presentes en los ámbitos urbanos.
 
 Índice de pérdida del sonido (STC) de algunos vidrios:
 
@@ -53,3 +75,23 @@ La acústica es un tema complejo que requiere un desarrollo más amplio. Aun as�
 | Laminado 3+3 | 31 dB |
 | DVH 4/12/4 | 31 dB |
 | DVH 4+4 (PVB 0,76)/12/4+4 (PVB 0,76) | 41 dB |
+
+## La ventana como sistema
+
+> "La ventana es un sistema que requiere de un funcionamiento y especificación adecuada de cada uno de sus elementos."
+
+Cuando especificás un DVH, también tenés que pensar en la carpintería y los herrajes que acompañen su buen desempeño térmico y acústico.
+
+- Carpintería: es importante considerar el galce disponible para alojar el espesor de vidrio que resiste la presión del viento.
+- Herrajes: deben soportar el peso de la hoja. Por ejemplo, un DVH de 3,00 x 2,00 m compuesto por dos vidrios laminados 4+4 pesa 240 kg. Cada rueda debe soportar al menos 120 kg para funcionar bien.
+
+## Ley de vidrio
+
+QCERO cumple con la ley de vidrio. En cada presupuesto proponemos los espesores de vidrio que corresponden a la seguridad necesaria.
+
+## Características
+
+- Ahorro de energía. En Europa, el 85% de las construcciones usa este tipo de carpinterías por su ahorro real de energía. La carpintería es el elemento más importante para evitar pérdidas de temperatura.
+- Hermeticidad máxima, aislamiento térmico y acústico. Está pensada para que no entren aire, viento ni tierra. Está calculada según norma y con ensayos de laboratorio de viento y estanquidad.
+- Sin condensación. Rompe el puente térmico de forma natural, sin condensación ni en perfiles ni en vidrios.
+- Gran resistencia.

@@ -1,45 +1,60 @@
 - nombre: Blanco
   slug: blanco
   imagen: 2021-08-blanco.webp
-- nombre: Nogal
-  slug: nogal
-  imagen: 2021-08-nogal.webp
+- nombre: Alpine
+  slug: alpine
+  imagen: color-alpine.webp
+- nombre: Peltre
+  slug: peltre
+  imagen: color-peltre.webp
+- nombre: Goldbronze
+  slug: goldbronze
+  imagen: color-goldbronze.webp
+- nombre: Jet Black
+  slug: jet-black
+  imagen: color-jet-black.webp
+- nombre: Mattex Kitami
+  slug: mattex-kitami
+  imagen: color-mattex-kitami.webp
+- nombre: Toffee
+  slug: toffee
+  imagen: color-toffee.webp
 - nombre: Golden Oak
   slug: golden-oak
-  imagen: 2021-08-golden-oak.webp
+  imagen: color-golden-oak.webp
+- nombre: Turner Oak
+  slug: turner-oak
+  imagen: color-turner-oak.webp
+- nombre: Grey Oak
+  slug: grey-oak
+  imagen: color-grey-oak.webp
+- nombre: Gris grafito
+  slug: gris-grafito
+  imagen: color-gris-grafito.webp
+- nombre: Wengue
+  slug: wengue
+  imagen: color-wengue.webp
+- nombre: Nogal
+  slug: nogal
+  imagen: color-nogal.webp
+- nombre: Lenga
+  slug: lenga
+  imagen: color-lenga.webp
 - nombre: Natural Oak
   slug: natural-oak
-  imagen: 2021-10-natual-oak.webp
-- nombre: Woodec Turner Oak
-  slug: woodec-turner-oak
-  imagen: 2021-10-woodec-turner-oak-color-nuevo.webp
+  imagen: color-natural-oak.webp
+- nombre: Brown Matt
+  slug: brown-matt
+  imagen: 2021-10-brown-matt.webp
 - nombre: Cherry
   slug: cherry
   imagen: 2021-10-cherry.webp
+- nombre: Gris metalizado
+  slug: gris-metalizado
+  imagen: 2021-10-gris-metalizado.webp
 - nombre: Sapelli
   slug: sapelli
   imagen: 2021-10-sapelli.webp
 - nombre: Sipo
   slug: sipo
   imagen: 2021-10-sipo.webp
-- nombre: Wengue
-  slug: wengue
-  imagen: 2021-08-wengue.webp
-- nombre: Gray Oak
-  slug: gray-oak
-  imagen: 2021-08-grey-oak-e1633536386903.webp
-- nombre: Peltre
-  slug: peltre
-  imagen: 2021-08-peltre.webp
-- nombre: Grafito
-  slug: grafito
-  imagen: 2021-09-gris-grafito.webp
-- nombre: Gris metalizado
-  slug: gris-metalizado
-  imagen: 2021-10-gris-metalizado.webp
-- nombre: Jet Black
-  slug: jet-black
-  imagen: 2021-10-jet-blak.webp
-- nombre: Brown Matt
-  slug: brown-matt
-  imagen: 2021-10-brown-matt.webp

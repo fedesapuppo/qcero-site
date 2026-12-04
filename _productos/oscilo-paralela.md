@@ -1,18 +1,20 @@
 ---
 title: Oscilo paralela
 categoria: aberturas
-orden: 8
-resumen: "Abertura de doble contacto, de alta eficiencia en el cierre, que se desliza como una corrediza."
-imagen: 2021-10-153f1aed-84d7-4289-af98-1213338145eb.webp
-galeria:
-  - 2021-10-7407caf1-df77-4b91-9778-810acb56b499.webp
-  - 2021-10-9860a45e-8148-4ca7-96d0-ea34509b6ca7.webp
-  - 2021-10-a1aa8f9f-94cd-497e-8d29-3848ca899ca8.webp
-  - 2021-10-ad075273-f623-4b3b-8b2e-d09db8c3a512.webp
-puntos:
-  - "Doble contacto para el cierre"
-  - "Alta eficiencia en el cierre"
-  - "Se desliza como una abertura corrediza"
+orden: 4
+resumen: "Es ideal si se quiere un cierre hermético y una apertura amplia a la vez."
+imagen: ab-oscilo-paralela-1.webp
+fotos:
+  - src: ab-oscilo-paralela-1.webp
+    alt: "Abertura oscilo paralela de PVC blanco cerrada"
+  - src: ab-oscilo-paralela-2.webp
+    alt: "Abertura oscilo paralela de PVC blanco con la hoja inclinada"
+  - src: ab-oscilo-paralela-3.webp
+    alt: "Abertura oscilo paralela de PVC blanco con la hoja deslizada"
+croquis: croquis-oscilo-paralela.webp
+como_funciona: "Tiene un paño fijo y una hoja grande que se desliza por delante. Para ventilar, la hoja se inclina un poco. Para abrir del todo, se desliza paralela al paño fijo. Al cerrar, queda hermética gracias al doble contacto."
+para_que: "Se usa en ventanales y salidas a patios, galerías y terrazas. Es ideal si se quiere un cierre hermético y una apertura amplia a la vez."
+mosquitero: "El mosquitero es opcional. Podés pedirlo en el formulario de presupuesto."
+redirect_from:
+  - /corredera-paralela/
 ---
-
-El sistema de aberturas oscilo paralelas se caracteriza por su alta eficiencia en el cierre, ya que es de doble contacto. A la vez, se puede deslizar de manera similar a una abertura corrediza.

@@ -1,0 +1,11 @@
+---
+title: Obras
+permalink: /obras/
+resumen: Obras reales con aberturas de PVC Qcero. Tocá una foto para verla en grande.
+cta: true
+---
+<ul class="obras-grilla">
+  {% for o in site.data.obras %}
+  <li><a href="{{ '/assets/img/' | append: o.imagen | relative_url }}" data-ampliar>{% if forloop.index <= 2 %}{% include img.html src=o.imagen alt=o.alt sizes="(min-width: 1100px) 25vw, (min-width: 700px) 33vw, 50vw" loading="eager" %}{% else %}{% include img.html src=o.imagen alt=o.alt sizes="(min-width: 1100px) 25vw, (min-width: 700px) 33vw, 50vw" %}{% endif %}</a></li>
+  {% endfor %}
+</ul>

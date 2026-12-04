@@ -1,0 +1,49 @@
+backend:
+  name: github
+  repo: fedesapuppo/qcero-site
+  branch: main
+locale: es
+media_folder: assets/img
+public_folder: ""
+collections:
+  - name: datos
+    label: Colores y obras
+    files:
+      - name: colores
+        label: Colores
+        file: _data/colores.yml
+        fields:
+          - name: colores
+            label: Colores
+            widget: list
+            root: true
+            summary: "{{nombre}}"
+            fields:
+              - { name: nombre, label: Nombre, widget: string }
+              - { name: slug, label: Identificador, widget: string }
+              - { name: imagen, label: Foto de la muestra, widget: image }
+      - name: obras
+        label: Obras
+        file: _data/obras.yml
+        fields:
+          - name: obras
+            label: Fotos de obras
+            widget: list
+            root: true
+            summary: "{{alt}}"
+            fields:
+              - { name: imagen, label: Foto, widget: image }
+              - { name: alt, label: Descripción de la foto, widget: string }
+  - name: productos
+    label: Productos
+    folder: _productos
+    create: false
+    extension: md
+    format: frontmatter
+    fields:
+      - { name: title, label: Nombre, widget: string }
+      - { name: resumen, label: Resumen, widget: string }
+      - { name: como_funciona, label: Cómo funciona, widget: text }
+      - { name: para_que, label: Para qué se usa, widget: text }
+      - { name: medida_maxima, label: Medida máxima, widget: string, required: false }
+      - { name: mosquitero, label: Nota de mosquitero, widget: string, required: false }

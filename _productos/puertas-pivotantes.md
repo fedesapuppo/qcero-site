@@ -1,22 +1,19 @@
 ---
-title: Puertas pivotantes
+title: Puerta pivotante
 categoria: puertas
-orden: 4
-resumen: "Puertas de hoja única de hasta 1,40 m de ancho y 2,40 m de alto, con bisagra que apoya el peso en el piso."
-imagen: 2021-10-pivotante-hasta-1-40-de-ancho-de-hoja-x-2-40-de-altura-rotated.webp
-galeria:
-  - 2021-10-img-20210725-wa0002.webp
-  - 2021-10-img-7634-rotated.webp
-  - 2021-10-img-20210906-wa0040.webp
-  - 2021-10-img-20210906-wa0039-e1633649154523.webp
-  - 2021-10-photo-2021-09-11-16-43-57-3-e1633545323119.webp
-puntos:
-  - Hasta 1,40 m de ancho por hoja
-  - Hasta 2,40 m de alto en una sola hoja
-  - Bisagra que lleva el peso al piso
-  - Placas macizas en nogal, roble y negro
+orden: 2
+resumen: "Se usa como puerta de ingreso principal, donde se busca una entrada amplia y de presencia."
+imagen: pu-pivotante-1.webp
+fotos:
+  - src: pu-pivotante-1.webp
+    alt: "Puerta pivotante de PVC símil madera cerrada, en un exhibidor"
+  - src: pu-pivotante-2.webp
+    alt: "Puerta pivotante de PVC con vidrio abierta sobre su eje, en un exhibidor"
+  - src: pu-pivotante-3.webp
+    alt: "Puerta pivotante de PVC símil madera abierta, vista de cerca"
+  - src: 2021-10-pivotante-hasta-1-40-de-ancho-de-hoja-x-2-40-de-altura-rotated.webp
+    alt: "Puerta pivotante de PVC negro abierta sobre su eje"
+como_funciona: "Es una puerta que no gira sobre bisagras laterales: lo hace sobre un eje vertical, y el peso de la hoja se apoya en el piso. Por eso se pueden hacer hojas más anchas y pesadas, de hasta 1,40 m de ancho por 2,40 m de alto en una sola hoja. Las hojas son de placa maciza y se ofrecen en Nogal, Roble y Negro."
+para_que: "Se usa como puerta de ingreso principal, donde se busca una entrada amplia y de presencia. Queda muy bien en frentes y accesos de diseño moderno, y también sirve para separar ambientes grandes dentro de la casa."
+medida_maxima: "Hasta 1,40 m de ancho por 2,40 m de alto en una sola hoja."
 ---
-
-Las puertas pivotantes tienen una bisagra que trabaja en un eje vertical y lleva el peso de la hoja al piso. Por eso permiten fabricar hojas de mayor ancho.
-
-Se fabrican hasta 1,40 m de ancho por 2,40 m de alto en una sola hoja, con placas macizas en nogal, roble y negro, que son únicas en el mercado.

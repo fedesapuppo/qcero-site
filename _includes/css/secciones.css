@@ -1,0 +1,42 @@
+.serv-intro { padding-top: 24px; padding-bottom: 8px; }
+.serv-destacado { font-size: 1.2rem; line-height: 1.55; color: var(--tinta); max-width: 46rem; margin: 0; }
+.serv-ancho { max-width: 46rem; }
+.serv-bloque { display: grid; gap: 24px; align-items: center; }
+.serv-bloque-texto { max-width: 46rem; }
+.serv-foto { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radio); background: var(--suave); }
+@media (min-width: 900px) {
+  .serv-bloque { grid-template-columns: 1.1fr 1fr; gap: 48px; }
+  #equipo.serv-bloque .serv-foto { order: -1; }
+}
+
+.serv-pasos { list-style: none; counter-reset: paso; padding: 0; margin: 24px 0 0; display: grid; gap: 16px; }
+.serv-pasos li { counter-increment: paso; padding: 20px; border: 1px solid var(--linea); border-radius: var(--radio); background: var(--blanco); scroll-margin-top: 88px; }
+.serv-pasos li::before { content: counter(paso); display: block; margin-bottom: 8px; font-family: var(--titulos); font-weight: 800; font-size: 2.4rem; line-height: 1; color: var(--naranja); }
+.serv-pasos li:target { border-color: var(--naranja); }
+.serv-pasos h3 { margin: 0 0 8px; }
+.serv-pasos p { margin: 0; color: var(--gris); }
+@media (min-width: 900px) { .serv-pasos { grid-template-columns: 1fr 1fr; gap: 20px; } }
+
+.serv-cierre { background: var(--suave); padding: 40px 16px; border-radius: var(--radio); text-align: center; }
+.serv-cierre p { font-family: var(--titulos); font-weight: 800; font-size: clamp(1.5rem, 4vw, 2rem); color: var(--negro); margin: 0 0 16px; line-height: 1.2; }
+
+.prof-bloque { border-top: 1px solid var(--linea); }
+.cuerpo > .saltos + .prof-bloque { border-top: 0; }
+.cuerpo > .prof-bloque + .prof-bloque { padding-top: 56px; }
+@media (min-width: 900px) { .cuerpo > .prof-bloque + .prof-bloque { padding-top: 80px; } }
+.prof-texto { max-width: 46rem; }
+.prof-texto h3 { margin-top: 1.4em; }
+.prof-bloque > h3 { margin-top: 40px; }
+.prof-pasos { padding-left: 1.4em; margin: 16px 0; display: grid; gap: 4px; }
+.prof-pasos li::marker { color: var(--naranja); font-weight: 700; }
+
+.prof-descargas { display: grid; gap: 16px; margin-top: 16px; }
+@media (min-width: 700px) { .prof-descargas { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1100px) { .prof-descargas { grid-template-columns: repeat(3, 1fr); } }
+.prof-linea { padding: 18px; background: var(--suave); border-radius: var(--radio); }
+.prof-linea h4 { font-family: var(--titulos); font-weight: 800; font-size: 1.25rem; color: var(--negro); margin: 0 0 8px; }
+.prof-linea ul { list-style: none; padding: 0; margin: 0; }
+.prof-linea li + li { border-top: 1px solid var(--linea); }
+.prof-linea a { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px; min-height: 44px; padding: 10px 0; color: var(--naranja-osc); font-weight: 600; text-decoration: none; }
+.prof-linea a:hover span { text-decoration: underline; }
+.prof-linea small { color: var(--gris); font-weight: 400; font-size: .85rem; white-space: nowrap; }

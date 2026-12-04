@@ -61,7 +61,17 @@ h3 { font-size: 1.4rem; }
 .marca { text-decoration: none; }
 .nav-escritorio { display: none; }
 .cabecera-fila { gap: 8px; }
-.cabecera-presupuesto { margin-left: auto; min-height: 44px; padding: 6px 14px; font-size: .92rem; white-space: nowrap; }
+.cabecera-presupuesto { margin-left: auto; min-height: 44px; padding: 6px 10px; font-size: .82rem; white-space: nowrap; }
+.cabecera .logo { gap: 6px; }
+.cabecera .logo-q { width: 32px; height: 32px; }
+.cabecera .logo-cero { font-size: 24px; }
+.cabecera .nav-movil summary { width: 44px; height: 44px; }
+@media (min-width: 420px) {
+  .cabecera-presupuesto { padding: 6px 14px; font-size: .92rem; }
+  .cabecera .logo { gap: 8px; }
+  .cabecera .logo-q { width: 40px; height: 40px; }
+  .cabecera .logo-cero { font-size: 30px; }
+}
 .nav-movil summary { list-style: none; cursor: pointer; width: 48px; height: 48px; display: grid; place-content: center; gap: 5px; }
 .nav-movil summary::-webkit-details-marker { display: none; }
 .nav-movil summary span { display: block; width: 24px; height: 2px; background: var(--negro); transition: transform .2s, opacity .2s; }

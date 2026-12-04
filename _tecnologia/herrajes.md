@@ -1,7 +1,7 @@
 ---
-title: Herrajes
-categoria: complementos
-orden: 1
+title: Herrajes multipunto
+grupo: herrajes
+orden: 4
 resumen: "Herrajes alemanes multipunto que cierran en los cuatro lados de la hoja, con cierre seguro y hermético."
 imagen: 2021-10-foto-producto.webp
 galeria:
@@ -10,11 +10,18 @@ galeria:
   - 2021-10-15857b29-e11a-4c6a-beda-80eb5473dfb9.webp
 puntos:
   - Herrajes alemanes
-  - Multipunto: cierra en los cuatro lados de la hoja
+  - Multipunto, cierra en los cuatro lados de la hoja
   - Cierre de seguridad y hermético
   - Aislamiento acústico, de viento y de tierra
 ---
 
+## Herrajes alemanes
+
 Trabajamos con herrajes alemanes que, combinados con nuestras aberturas, dan como resultado un producto de alta prestación.
 
-Nuestros herrajes son multipunto: cierran en los cuatro lados de la hoja. Así logran un cierre de seguridad y hermético, y aíslan del ruido, del viento y de la tierra.
+## Cierre multipunto
+
+Nuestros herrajes son multipunto: cierran en los cuatro lados de la hoja. Así logran:
+
+- Un cierre de seguridad y hermético.
+- Aislamiento del ruido, del viento y de la tierra.
