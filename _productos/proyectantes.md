@@ -4,6 +4,7 @@ categoria: aberturas
 orden: 8
 resumen: "La proyectante abre hacia afuera desde la parte de abajo."
 imagen: ab-proyectante-1.webp
+tono: "#717b83"
 fotos:
   - src: ab-proyectante-1.webp
     alt: "Ventana proyectante de PVC negro abierta, vista desde afuera"

@@ -4,6 +4,7 @@ grupo: perfiles
 orden: 1
 resumen: "Sistema corredizo con matricería austríaca y óptimo costo-beneficio, para 2, 3, 4 o 6 hojas móviles."
 imagen: 2021-07-advance.webp
+tono: "#cccbc8"
 galeria: []
 video: g8zD0PRMwu0
 puntos:

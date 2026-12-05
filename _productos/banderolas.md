@@ -4,6 +4,7 @@ categoria: aberturas
 orden: 7
 resumen: "Es la ventana alta clásica que se ve sobre las puertas."
 imagen: ab-banderola-1.webp
+tono: "#807f7c"
 fotos:
   - src: ab-banderola-1.webp
     alt: "Banderola de PVC símil madera cerrada, sobre una abertura"

@@ -4,6 +4,7 @@ categoria: persianas
 orden: 1
 resumen: "Es una persiana que se sube y se baja sola, sin cinta ni manivela."
 imagen: 2021-06-ff517b08-c5bc-4df9-b08f-db1e0c279314-e1633395882610.webp
+tono: "#5b4632"
 fotos:
   - src: 2021-06-ff517b08-c5bc-4df9-b08f-db1e0c279314-e1633395882610.webp
     alt: "Persiana automática de PVC símil madera junto a una puerta"

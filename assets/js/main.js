@@ -42,7 +42,7 @@
     var buscado = color.trim().toLowerCase();
     var radios = document.querySelectorAll('.formulario input[type="radio"][name="Color"]');
     var elegido = Array.prototype.find.call(radios, function (r) { return r.value.toLowerCase() === buscado; });
-    var otro = document.querySelector('.formulario [name="Otro color"]');
+    var otro = document.querySelector('.formulario [name="Color-alternativo"]');
     if (elegido) elegido.checked = true;
     else if (otro) otro.value = color;
   }

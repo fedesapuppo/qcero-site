@@ -4,6 +4,7 @@ categoria: aberturas
 orden: 1
 resumen: "Deja pasar la luz y la vista sin interrupciones."
 imagen: ab-pano-fijo-1.webp
+tono: "#9ea19e"
 fotos:
   - src: ab-pano-fijo-1.webp
     alt: "Paños fijos altos de PVC negro en un ambiente"

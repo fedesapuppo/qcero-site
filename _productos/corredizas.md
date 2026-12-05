@@ -4,6 +4,7 @@ categoria: aberturas
 orden: 2
 resumen: "Las hojas se deslizan hacia los costados sobre rieles, una por delante de la otra."
 imagen: ab-corrediza-1.webp
+tono: "#a5a09d"
 fotos:
   - src: ab-corrediza-1.webp
     alt: "Ventana corrediza de PVC símil madera de dos hojas, vista desde el interior"

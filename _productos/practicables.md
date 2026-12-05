@@ -4,6 +4,7 @@ categoria: aberturas
 orden: 5
 resumen: "Es la apertura tradicional: la hoja gira sobre bisagras laterales, como una puerta."
 imagen: ab-practicable-1.webp
+tono: "#72706d"
 fotos:
   - src: ab-practicable-1.webp
     alt: "Puerta ventana practicable de PVC símil madera cerrada"

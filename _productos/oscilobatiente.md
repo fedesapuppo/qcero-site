@@ -4,6 +4,7 @@ categoria: aberturas
 orden: 3
 resumen: "Tiene dos movimientos con una sola manija."
 imagen: ab-oscilobatiente-1.webp
+tono: "#888884"
 fotos:
   - src: ab-oscilobatiente-1.webp
     alt: "Ventana oscilobatiente de PVC blanco cerrada"

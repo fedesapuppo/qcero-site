@@ -4,6 +4,7 @@ categoria: puertas
 orden: 1
 resumen: "Es una buena opción para quien busca una puerta que cierre bien y mantenga el ajuste durante muchos años."
 imagen: pu-bisagra-04.webp
+tono: "#b09575"
 fotos:
   - src: pu-bisagra-01.webp
     alt: "Puerta de ingreso de PVC símil madera de una hoja con vidrio lateral angosto"
