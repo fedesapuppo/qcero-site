@@ -259,7 +259,15 @@ blockquote { font-family: var(--titulos); font-size: clamp(1.5rem, 4vw, 2.2rem);
   .pie-sucursal > p:has(> a:only-child) { width: auto; order: 2; }
   .pie-contacto p:has(> a) { display: flex; flex-wrap: wrap; column-gap: 18px; }
   .pie-sep { display: none; }
-  .pie-legal { margin-top: 16px; padding-top: 12px; }
+  .pie-legal {
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    min-height: calc(var(--wa-lado) + env(safe-area-inset-bottom));
+    padding-top: 0;
+    padding-bottom: env(safe-area-inset-bottom);
+    padding-right: calc(16px + var(--wa-lado) + var(--wa-borde) + 8px + env(safe-area-inset-right));
+  }
 }
 
 .whatsapp-flotante { position: fixed; right: var(--wa-borde); bottom: calc(var(--wa-borde) + env(safe-area-inset-bottom)); z-index: 30; width: var(--wa-lado); height: var(--wa-lado); border-radius: 50%; background: #25d366; color: var(--blanco); display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
