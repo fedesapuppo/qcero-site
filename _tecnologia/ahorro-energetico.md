@@ -6,6 +6,7 @@ beneficios: true
 permalink: /ahorro-energetico/
 resumen: "Hasta 60% de ahorro de energía con aberturas de PVC que mantienen tus ambientes cálidos o fríos."
 imagen: 2021-06-linea-jumbo-3-guias-exterior.webp
+tono: "#a3a5a4"
 redirect_from:
   - /app-de-etiquetado/
 ---

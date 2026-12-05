@@ -4,6 +4,7 @@ grupo: perfiles
 orden: 2
 resumen: "Sistema corredizo con matricería austríaca que admite umbrales de aluminio y alturas de hasta 2,3 m."
 imagen: 2021-07-prime.webp
+tono: "#cdccc8"
 galeria: []
 video: J3lIrl0db3Q
 puntos:

@@ -4,6 +4,7 @@ grupo: perfiles
 orden: 3
 resumen: "Sistema corredizo para grandes luces, de hasta 3 metros de altura, con refuerzo de acero galvanizado."
 imagen: 2021-06-linea-jumbo-3-guias-exterior.webp
+tono: "#a3a5a4"
 galeria:
   - 2021-07-linea-junbo.webp
 video: QLffWXTlJ9Q

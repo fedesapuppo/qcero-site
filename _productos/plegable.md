@@ -4,6 +4,7 @@ categoria: aberturas
 orden: 6
 resumen: "Tiene de 3 a 7 hojas, divididas en dos grupos."
 imagen: ab-plegable-1.webp
+tono: "#767d80"
 fotos:
   - src: ab-plegable-1.webp
     alt: "Abertura plegable de PVC gris abierta hacia una galería"

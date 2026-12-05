@@ -4,6 +4,7 @@ grupo: vidrios
 orden: 5
 resumen: "Doble vidriado hermético a medida, con mejor aislación térmica y acústica que el vidrio simple."
 imagen: 2021-06-qcero-vidrios.webp
+tono: "#adaa9f"
 galeria:
   - 2021-06-bc93430b-0919-4ffd-9da7-419fc1ac1dd5.webp
 puntos:

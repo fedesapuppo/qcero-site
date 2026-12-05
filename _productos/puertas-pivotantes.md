@@ -4,6 +4,7 @@ categoria: puertas
 orden: 2
 resumen: "Se usa como puerta de ingreso principal, donde se busca una entrada amplia y de presencia."
 imagen: pu-pivotante-1.webp
+tono: "#706862"
 fotos:
   - src: pu-pivotante-1.webp
     alt: "Puerta pivotante de PVC símil madera cerrada, en un exhibidor"

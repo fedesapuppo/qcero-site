@@ -4,6 +4,7 @@ grupo: herrajes
 orden: 4
 resumen: "Herrajes alemanes multipunto que cierran en los cuatro lados de la hoja, con cierre seguro y hermético."
 imagen: 2021-10-foto-producto.webp
+tono: "#cecece"
 galeria:
   - 2021-10-f54d3941-41b3-48f6-aea2-fb8c2b0c551f.webp
   - 2021-10-f02bc26b-7df2-4dd7-8567-41fe1f663169.webp

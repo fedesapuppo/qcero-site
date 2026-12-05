@@ -56,7 +56,7 @@ redirect_from:
     {% assign foto = site.static_files | where: "path", ruta | first %}
     {% endif %}
     <a class="tarjeta" href="{{ '/productos/' | relative_url }}#{{ c.slug }}">
-      {% if foto %}{% include img.html src=primero.imagen alt="" loading="eager" sizes="(min-width: 900px) 33vw, (min-width: 600px) 50vw, 100vw" %}{% endif %}
+      {% if foto %}{% include img.html src=primero.imagen alt="" fondo=primero.tono loading="eager" sizes="(min-width: 900px) 33vw, (min-width: 600px) 50vw, 100vw" %}{% endif %}
       <span class="tarjeta-texto"><strong>{{ c.nombre }}</strong><span>{{ c.texto }}</span></span>
     </a>
     {% endfor %}

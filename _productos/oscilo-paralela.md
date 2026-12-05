@@ -4,6 +4,7 @@ categoria: aberturas
 orden: 4
 resumen: "Es ideal si se quiere un cierre hermético y una apertura amplia a la vez."
 imagen: ab-oscilo-paralela-1.webp
+tono: "#83837e"
 fotos:
   - src: ab-oscilo-paralela-1.webp
     alt: "Abertura oscilo paralela de PVC blanco cerrada"
