@@ -39,12 +39,12 @@
 
   <footer class="pie">
     <div class="contenedor pie-grilla">
-      <div>
+      <div class="pie-marca">
         {% include logo.html %}
         <p>Confort y precisión en cada proyecto.</p>
       </div>
       {% for s in site.data.empresa.sucursales %}
-      <div>
+      <div class="pie-sucursal">
         <h2>{{ s.nombre }}</h2>
         <p>{{ s.direccion }}<br>{{ s.localidad }}</p>
         <p><a href="tel:{{ s.telefono | remove: ' ' }}">{{ s.telefono }}</a></p>
@@ -53,16 +53,16 @@
       </div>
       {% endfor %}
       {% for p in site.data.empresa.proximamente %}
-      <div>
+      <div class="pie-proximo">
         <h2>{{ p.nombre }} <span class="etiqueta">Próximamente</span></h2>
         <p>{{ p.texto }}</p>
         <p><a href="{% include wa-url.html texto=p.whatsapp_texto %}" rel="noopener">Consultar por WhatsApp</a></p>
       </div>
       {% endfor %}
-      <div>
+      <div class="pie-contacto">
         <h2>Contacto</h2>
         <p><a href="mailto:{{ site.data.empresa.email }}">{{ site.data.empresa.email }}</a></p>
-        <p>{% for r in site.data.empresa.redes %}<a href="{{ r.url }}" rel="noopener">{{ r.nombre }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+        <p>{% for r in site.data.empresa.redes %}<a href="{{ r.url }}" rel="noopener">{{ r.nombre }}</a>{% unless forloop.last %}<span class="pie-sep"> · </span>{% endunless %}{% endfor %}</p>
       </div>
     </div>
     <div class="contenedor pie-legal">© {{ site.time | date: "%Y" }} {{ site.data.empresa.nombre }}</div>
