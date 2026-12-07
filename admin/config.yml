@@ -44,5 +44,4 @@ collections:
       - { name: resumen, label: Resumen, widget: string }
       - { name: como_funciona, label: Cómo funciona, widget: text }
       - { name: para_que, label: Para qué se usa, widget: text }
-      - { name: medida_maxima, label: Medida máxima, widget: string, required: false }
       - { name: mosquitero, label: Nota de mosquitero, widget: string, required: false }

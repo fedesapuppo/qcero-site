@@ -58,23 +58,3 @@
   slug: natural-oak
   imagen: color-natural-oak.webp
   tono: "#c19b4f"
-- nombre: Brown Matt
-  slug: brown-matt
-  imagen: 2021-10-brown-matt.webp
-  tono: "#56544b"
-- nombre: Cherry
-  slug: cherry
-  imagen: 2021-10-cherry.webp
-  tono: "#965448"
-- nombre: Gris metalizado
-  slug: gris-metalizado
-  imagen: 2021-10-gris-metalizado.webp
-  tono: "#969796"
-- nombre: Sapelli
-  slug: sapelli
-  imagen: 2021-10-sapelli.webp
-  tono: "#6e4941"
-- nombre: Sipo
-  slug: sipo
-  imagen: 2021-10-sipo.webp
-  tono: "#98624c"
