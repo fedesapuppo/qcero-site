@@ -35,10 +35,6 @@ layout: default
       {% capture alt_croquis %}Croquis técnico de {{ page.title | downcase }}{% endcapture %}
       <figure class="prod-croquis">{% include img.html src=page.croquis alt=alt_croquis ancho=1200 alto=1000 sizes="(min-width: 900px) 40vw, 100vw" %}</figure>
       {% endif %}
-      {% if page.medida_maxima %}
-      <h2>Medida máxima</h2>
-      <p>{{ page.medida_maxima }}</p>
-      {% endif %}
       {% if page.mosquitero %}
       <h2>Mosquitero</h2>
       <p>{{ page.mosquitero }}</p>

@@ -15,7 +15,7 @@ redirect_from:
 
 Ahorrá energía manteniendo tus ambientes cálidos o fríos con tecnología sustentable y aberturas de PVC.
 
-Por su diseño y construcción, las aberturas de Tecnoperfiles permiten el máximo aislamiento térmico, lo que disminuye el consumo de energía.
+Por su diseño y construcción, las aberturas con perfiles Muchtek permiten el máximo aislamiento térmico, lo que disminuye el consumo de energía.
 
 ## Perfiles con alma de acero
 
