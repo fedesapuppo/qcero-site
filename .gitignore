@@ -2,3 +2,5 @@ _site/
 .jekyll-cache/
 vendor/
 .bundle/
+.wrangler/
+node_modules/
