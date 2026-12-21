@@ -46,36 +46,4 @@
     if (elegido) elegido.checked = true;
     else if (otro) otro.value = color;
   }
-
-  var presupuesto = document.querySelector(".form-presupuesto");
-  if (presupuesto) {
-    var vacio = function (c) {
-      if (c.type === "file") return c.files.length === 0;
-      if (c.type === "radio") return !presupuesto.querySelector('[name="' + c.name + '"]:checked');
-      return c.value.trim() === "";
-    };
-
-    presupuesto.addEventListener("submit", function () {
-      var asunto = presupuesto.querySelector('[name="_subject"]');
-      var nombre = presupuesto.querySelector('[name="Nombre"]').value.trim();
-      var zona = presupuesto.querySelector('[name="Zona"]').value.trim();
-      if (asunto) asunto.value = "Pedido de presupuesto: " + nombre + ", " + zona;
-
-      var apagados = [];
-      Array.prototype.forEach.call(presupuesto.elements, function (c) {
-        if (!c.name || c.name.charAt(0) === "_" || c.disabled || !vacio(c)) return;
-        c.disabled = true;
-        apagados.push(c);
-      });
-
-      setTimeout(function () {
-        apagados.forEach(function (c) { c.disabled = false; });
-      }, 0);
-    });
-
-    window.addEventListener("pageshow", function () {
-      Array.prototype.forEach.call(presupuesto.elements, function (c) { c.disabled = false; });
-    });
-  }
 })();
-

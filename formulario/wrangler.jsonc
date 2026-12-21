@@ -1,0 +1,16 @@
+{
+  "name": "qcero-formulario",
+  "account_id": "c1efecfd810b36e4c4c717026c71a9ee",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "routes": [{ "pattern": "formulario.qcero.com.ar", "custom_domain": true }],
+  "observability": { "enabled": true },
+  "vars": {
+    "SITIO": "https://www.qcero.com.ar",
+    "DESTINO": "info@qcero.com.ar",
+    "REMITENTE": "Web Qcero <web@envios.qcero.com.ar>",
+    "WHATSAPP": "5493547512299"
+  }
+}

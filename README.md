@@ -9,3 +9,4 @@ Static site for qcero.com.ar, built with Jekyll.
 - The deploy runs it before `jekyll build`, so photos uploaded through `/admin/` need no manual step. Files it makes in CI are not committed.
 - Local: `bundle install && bundle exec jekyll serve`.
 - Pushing to `main` publishes through GitHub Actions.
+- Quote form: `formulario/` is a Cloudflare Worker at `formulario.qcero.com.ar` that mails each request through Resend. Test with `npm test`, publish with `npm run deploy`. It needs the `RESEND_API_KEY` secret. Pushing to `main` does not deploy it.

@@ -34,4 +34,5 @@ exclude:
   - Gemfile.lock
   - mise.toml
   - scripts
+  - formulario
   - vendor

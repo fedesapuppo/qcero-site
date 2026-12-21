@@ -2,10 +2,7 @@
 title: Pedí tu presupuesto
 resumen: Completá lo que sepas. Con estos datos te cotizamos más rápido y con más precisión.
 ---
-<form class="formulario form-presupuesto" action="https://formsubmit.co/{{ site.data.empresa.formulario_email | default: site.data.empresa.email }}" method="post" enctype="multipart/form-data">
-  <input type="hidden" name="_subject" value="Pedido de presupuesto desde la web">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_next" value="{{ '/gracias/' | absolute_url }}">
+<form class="formulario form-presupuesto" action="https://formulario.qcero.com.ar/" method="post" enctype="multipart/form-data">
   <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off" aria-hidden="true">
 
   <fieldset>
