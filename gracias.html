@@ -1,5 +1,11 @@
 ---
 title: ¡Gracias!
 resumen: Recibimos tu pedido. Te respondemos a la brevedad.
+noindex: true
+sitemap: false
 ---
 <p class="botones"><a class="boton" href="{{ '/' | relative_url }}">Volver al inicio</a> <a class="boton boton-claro" href="{% include wa-url.html texto="Hola, les envié un pedido de presupuesto desde la web." %}" rel="noopener">Escribinos por WhatsApp</a></p>
+<script>
+  var visita = performance.getEntriesByType('navigation')[0];
+  if (!visita || visita.type === 'navigate') gtag('event', 'formulario_presupuesto');
+</script>
