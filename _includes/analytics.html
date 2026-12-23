@@ -1,0 +1,14 @@
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z7XW7CY8K6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Z7XW7CY8K6');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (/wa\.me|whatsapp/i.test(href)) gtag('event', 'whatsapp');
+    else if (/^tel:/i.test(href)) gtag('event', 'clic_telefono');
+  });
+</script>

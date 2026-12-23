@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include analytics.html %}
   <title>{% if page.title and page.url != "/" %}{{ page.title }} | {% endif %}Qcero, aberturas de PVC</title>
   <meta name="description" content="{{ page.resumen | default: site.description | strip_html | escape }}">
   {% if site.preview %}<meta name="robots" content="noindex, nofollow">{% else %}<link rel="canonical" href="{{ page.url | absolute_url }}">{% endif %}
