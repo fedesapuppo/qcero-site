@@ -14,6 +14,7 @@ puntos:
   - 41 dB de STC con DVH 4+4 PVB y cámara de 12 mm
   - Cada presupuesto propone el espesor que exige la ley
 redirect_from:
+  - /categoria/area-tecnica/vidrios/
   - /vidrios/
 ---
 

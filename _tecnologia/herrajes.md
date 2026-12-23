@@ -14,6 +14,8 @@ puntos:
   - Multipunto, cierra en los cuatro lados de la hoja
   - Cierre de seguridad y hermético
   - Aislamiento acústico, de viento y de tierra
+redirect_from:
+  - /categoria/area-tecnica/herrajes/
 ---
 
 ## Herrajes alemanes
